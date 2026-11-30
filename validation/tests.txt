@@ -1,0 +1,12 @@
+test_model_input_schema_excludes_label_columns (test_experiment.RiskExperimentTests.test_model_input_schema_excludes_label_columns) ... ok
+test_monitor_filters_labels_not_yet_matured (test_experiment.RiskExperimentTests.test_monitor_filters_labels_not_yet_matured) ... ok
+test_paired_bootstrap_has_zero_delta_for_same_predictions (test_experiment.RiskExperimentTests.test_paired_bootstrap_has_zero_delta_for_same_predictions) ... ok
+test_psi_detects_designed_shift (test_experiment.RiskExperimentTests.test_psi_detects_designed_shift) ... ok
+test_review_budget_and_tie_break (test_experiment.RiskExperimentTests.test_review_budget_and_tie_break) ... ok
+test_split_respects_delayed_label_cutoffs (test_experiment.RiskExperimentTests.test_split_respects_delayed_label_cutoffs) ... ok
+test_velocity_uses_only_strictly_earlier_rows (test_experiment.RiskExperimentTests.test_velocity_uses_only_strictly_earlier_rows) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.056s
+
+OK
