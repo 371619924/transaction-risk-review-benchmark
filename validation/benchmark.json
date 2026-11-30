@@ -1,0 +1,85 @@
+{
+  "runtime": {
+    "python": "3.12.14",
+    "sqlite": "3.53.1",
+    "numpy": "2.3.5",
+    "scikit_learn": "1.8.0",
+    "pandas": "2.2.3",
+    "joblib": "1.5.3"
+  },
+  "synthetic_rows": 32000,
+  "review_fraction": 0.05,
+  "bootstrap_draws": 2000,
+  "splits": {
+    "train": {
+      "first_day": 0,
+      "last_day": 55,
+      "rows": 17920
+    },
+    "validation": {
+      "first_day": 63,
+      "last_day": 77,
+      "rows": 4800
+    },
+    "holdout": {
+      "first_day": 85,
+      "last_day": 99,
+      "rows": 4800
+    }
+  },
+  "tuned": [
+    {
+      "max_leaf_nodes": 7,
+      "avg_precision": 0.0623395381074211
+    },
+    {
+      "max_leaf_nodes": 15,
+      "avg_precision": 0.06206441330520199
+    },
+    {
+      "max_leaf_nodes": 31,
+      "avg_precision": 0.056650287506762646
+    }
+  ],
+  "selected": {
+    "max_leaf_nodes": 7,
+    "min_samples_leaf": 45
+  },
+  "holdout": {
+    "logistic_regression": {
+      "rows": 4800,
+      "positives": 128,
+      "prevalence": 0.02666666666666667,
+      "average_precision": 0.06497841060606116,
+      "reviewed": 240,
+      "captured": 18,
+      "recall_at_budget": 0.140625,
+      "precision_at_budget": 0.075
+    },
+    "gradient_boosting": {
+      "rows": 4800,
+      "positives": 128,
+      "prevalence": 0.02666666666666667,
+      "average_precision": 0.07055914244988877,
+      "reviewed": 240,
+      "captured": 24,
+      "recall_at_budget": 0.1875,
+      "precision_at_budget": 0.1
+    },
+    "paired_daily_bootstrap_recall_delta_ci95": [
+      -0.0224052812858783,
+      0.1037037037037037
+    ]
+  },
+  "monitor": {
+    "as_of_day": 99,
+    "scored": 2240,
+    "matured": 793,
+    "reviewed": 112,
+    "matured_reviews": 41,
+    "matured_review_precision": 0.14634146341463414,
+    "score_psi": 0.13912376102557245,
+    "drift_alert_at_demo_threshold": false
+  },
+  "reloaded_model_matches": true
+}
